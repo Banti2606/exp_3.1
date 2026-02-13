@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/exp_3.1/static/css/main.a78646b0.css",
+    "main.js": "/exp_3.1/static/js/main.e556a03d.js",
+    "static/js/453.37e01942.chunk.js": "/exp_3.1/static/js/453.37e01942.chunk.js",
+    "static/media/wireless_headphones.png": "/exp_3.1/static/media/wireless_headphones.db0f62f3d36ddc39a0dc.png",
+    "index.html": "/exp_3.1/index.html",
+    "main.a78646b0.css.map": "/exp_3.1/static/css/main.a78646b0.css.map",
+    "main.e556a03d.js.map": "/exp_3.1/static/js/main.e556a03d.js.map",
+    "453.37e01942.chunk.js.map": "/exp_3.1/static/js/453.37e01942.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a78646b0.css",
+    "static/js/main.e556a03d.js"
+  ]
+}
